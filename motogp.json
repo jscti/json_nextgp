@@ -2464,9 +2464,9 @@
                 "end": "2026-11-21T11:30:00+00:00",
                 "endLocal": "2026-11-21T11:30:00Z",
                 "hasTime": true,
-                "weatherCondition": 500,
-                "weatherIcon": "10d",
-                "weatherRainProbability": 0.33,
+                "weatherCondition": null,
+                "weatherIcon": null,
+                "weatherRainProbability": null,
                 "isNightEvent": false,
                 "channels": [
                     {
@@ -2488,9 +2488,9 @@
                 "end": "2026-11-21T15:00:00+00:00",
                 "endLocal": "2026-11-21T15:00:00Z",
                 "hasTime": true,
-                "weatherCondition": 500,
-                "weatherIcon": "10d",
-                "weatherRainProbability": 0.44,
+                "weatherCondition": null,
+                "weatherIcon": null,
+                "weatherRainProbability": null,
                 "isNightEvent": false,
                 "channels": [
                     {
@@ -2633,7 +2633,7 @@
                         "channelCode": ""
                     }
                 ],
-                "hasSummary": false
+                "hasSummary": true
             },
             {
                 "id": "dd7daa4b4",
@@ -2661,7 +2661,7 @@
                         "channelCode": ""
                     }
                 ],
-                "hasSummary": false
+                "hasSummary": true
             },
             {
                 "id": "2f697c98f",
@@ -2669,10 +2669,10 @@
                 "subtitle": "Sprint",
                 "type": "race",
                 "index": 1,
-                "start": "2026-11-28T14:00:00+00:00",
-                "startLocal": "2026-11-28T15:00:00+01:00",
-                "end": "2026-11-28T14:30:00+00:00",
-                "endLocal": "2026-11-28T15:30:00+01:00",
+                "start": "2026-11-28T14:30:00+00:00",
+                "startLocal": "2026-11-28T15:30:00+01:00",
+                "end": "2026-11-28T15:00:00+00:00",
+                "endLocal": "2026-11-28T16:00:00+01:00",
                 "hasTime": true,
                 "weatherCondition": 800,
                 "weatherIcon": "01d",
@@ -2690,7 +2690,7 @@
                         "channelCode": ""
                     }
                 ],
-                "hasSummary": false
+                "hasSummary": true
             },
             {
                 "id": "bc06fbb53",

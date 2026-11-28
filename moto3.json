@@ -4348,9 +4348,9 @@
                 "end": "2026-11-21T13:25:00+00:00",
                 "endLocal": "2026-11-21T13:25:00Z",
                 "hasTime": true,
-                "weatherCondition": 500,
-                "weatherIcon": "10d",
-                "weatherRainProbability": 0.33,
+                "weatherCondition": null,
+                "weatherIcon": null,
+                "weatherRainProbability": null,
                 "isNightEvent": false,
                 "channels": [
                     {
@@ -4468,7 +4468,7 @@
                         "channelCode": ""
                     }
                 ],
-                "hasSummary": false
+                "hasSummary": true
             },
             {
                 "id": "7b7646baf",
@@ -4491,7 +4491,7 @@
                         "channelCode": ""
                     }
                 ],
-                "hasSummary": false
+                "hasSummary": true
             },
             {
                 "id": "fa8227f1b",
@@ -4503,7 +4503,7 @@
                 "end": "2026-11-29T11:00:00+00:00",
                 "endLocal": "2026-11-29T12:00:00+01:00",
                 "hasTime": true,
-                "weatherCondition": 803,
+                "weatherCondition": 804,
                 "weatherIcon": "04d",
                 "weatherRainProbability": 0,
                 "isNightEvent": false,
