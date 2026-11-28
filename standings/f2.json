@@ -18,9 +18,9 @@
             {
                 "name": "Nikola Tsolov",
                 "position": 2,
-                "races": 21,
-                "points": 200,
-                "diff": -7,
+                "races": 22,
+                "points": 205,
+                "diff": -2,
                 "parentName": "Campos Racing",
                 "wins": 6,
                 "podiums": 9
@@ -28,9 +28,9 @@
             {
                 "name": "Alex Dunne",
                 "position": 3,
-                "races": 23,
-                "points": 189,
-                "diff": -18,
+                "races": 24,
+                "points": 193,
+                "diff": -14,
                 "parentName": "Rodin Motorsport",
                 "wins": 1,
                 "podiums": 9
@@ -38,17 +38,27 @@
             {
                 "name": "Gabriele Minì",
                 "position": 4,
-                "races": 24,
-                "points": 163,
-                "diff": -44,
+                "races": 25,
+                "points": 165,
+                "diff": -42,
                 "parentName": "MP Motorsport",
                 "wins": 2,
                 "podiums": 9
             },
             {
-                "name": "Dino Beganovic",
+                "name": "Noel León",
                 "position": 5,
-                "races": 23,
+                "races": 24,
+                "points": 139,
+                "diff": -68,
+                "parentName": "Campos Racing",
+                "wins": 3,
+                "podiums": 6
+            },
+            {
+                "name": "Dino Beganovic",
+                "position": 6,
+                "races": 24,
                 "points": 137,
                 "diff": -70,
                 "parentName": "DAMS Lucas Oil",
@@ -56,39 +66,29 @@
                 "podiums": 7
             },
             {
-                "name": "Noel León",
-                "position": 6,
-                "races": 23,
-                "points": 133,
-                "diff": -74,
-                "parentName": "Campos Racing",
-                "wins": 3,
-                "podiums": 5
-            },
-            {
                 "name": "Martinius Stenshorne",
                 "position": 7,
-                "races": 22,
-                "points": 107,
-                "diff": -100,
+                "races": 23,
+                "points": 118,
+                "diff": -89,
                 "parentName": "Rodin Motorsport",
-                "wins": 1,
-                "podiums": 4
+                "wins": 2,
+                "podiums": 5
             },
             {
                 "name": "Joshua Duerksen",
                 "position": 8,
-                "races": 21,
-                "points": 90,
-                "diff": -117,
+                "races": 22,
+                "points": 98,
+                "diff": -109,
                 "parentName": "Invicta Racing",
                 "wins": 4,
-                "podiums": 4
+                "podiums": 5
             },
             {
                 "name": "Kush Maini",
                 "position": 9,
-                "races": 22,
+                "races": 23,
                 "points": 90,
                 "diff": -117,
                 "countryCode": "IN",
@@ -109,7 +109,7 @@
             {
                 "name": "Tasanapol Inthraphuvasak",
                 "position": 11,
-                "races": 19,
+                "races": 20,
                 "points": 71,
                 "diff": -136,
                 "parentName": "ART Grand Prix",
@@ -119,7 +119,7 @@
             {
                 "name": "Ritomo Miyata",
                 "position": 12,
-                "races": 23,
+                "races": 24,
                 "points": 70,
                 "diff": -137,
                 "countryCode": "JP",
@@ -130,17 +130,27 @@
             {
                 "name": "Rafael Villagomez",
                 "position": 13,
-                "races": 18,
-                "points": 42,
-                "diff": -165,
+                "races": 19,
+                "points": 43,
+                "diff": -164,
                 "countryCode": "MX",
                 "parentName": "Van Amersfoort Racing",
                 "wins": 0,
                 "podiums": 3
             },
             {
-                "name": "John Bennett",
+                "name": "Oliver Goethe",
                 "position": 14,
+                "races": 20,
+                "points": 40,
+                "diff": -167,
+                "parentName": "MP Motorsport",
+                "wins": 0,
+                "podiums": 2
+            },
+            {
+                "name": "John Bennett",
+                "position": 15,
                 "races": 17,
                 "points": 38,
                 "diff": -169,
@@ -149,19 +159,9 @@
                 "podiums": 2
             },
             {
-                "name": "Oliver Goethe",
-                "position": 15,
-                "races": 19,
-                "points": 37,
-                "diff": -170,
-                "parentName": "MP Motorsport",
-                "wins": 0,
-                "podiums": 2
-            },
-            {
                 "name": "Roman Bilinski",
                 "position": 16,
-                "races": 22,
+                "races": 23,
                 "points": 36,
                 "diff": -171,
                 "parentName": "HitechGP",
@@ -171,7 +171,7 @@
             {
                 "name": "Sebastian Montoya",
                 "position": 17,
-                "races": 20,
+                "races": 21,
                 "points": 30,
                 "diff": -177,
                 "countryCode": "CO",
@@ -182,7 +182,7 @@
             {
                 "name": "Emerson Fittipaldi Jr.",
                 "position": 18,
-                "races": 21,
+                "races": 22,
                 "points": 28,
                 "diff": -179,
                 "countryCode": "BR",
@@ -240,6 +240,38 @@
                 "parentName": "Van Amersfoort Racing",
                 "wins": 0,
                 "podiums": 0
+            },
+            {
+                "name": "Nicola Lacorte",
+                "position": 24,
+                "races": 1,
+                "points": 0,
+                "diff": -207,
+                "countryCode": "IT",
+                "parentName": "Prema Powerteam",
+                "wins": 0,
+                "podiums": 0
+            },
+            {
+                "name": "Ugo Ugochukwu",
+                "position": 25,
+                "races": 1,
+                "points": 0,
+                "diff": -207,
+                "parentName": "Van Amersfoort Racing",
+                "wins": 0,
+                "podiums": 0
+            },
+            {
+                "name": "Nicolas Pino",
+                "position": 26,
+                "races": 1,
+                "points": 0,
+                "diff": -207,
+                "countryCode": "CL",
+                "parentName": "AIX Racing",
+                "wins": 0,
+                "podiums": 0
             }
         ]
     },
@@ -251,37 +283,37 @@
             {
                 "name": "Campos Racing",
                 "position": 1,
-                "races": 25,
-                "points": 333,
+                "races": 26,
+                "points": 344,
                 "diff": 0,
                 "countryCode": "ES",
                 "wins": 0,
                 "podiums": 0
             },
             {
-                "name": "Invicta Racing",
+                "name": "Rodin Motorsport",
                 "position": 2,
-                "races": 25,
-                "points": 297,
-                "diff": -36,
+                "races": 24,
+                "points": 311,
+                "diff": -33,
                 "wins": 0,
                 "podiums": 0
             },
             {
-                "name": "Rodin Motorsport",
+                "name": "Invicta Racing",
                 "position": 3,
-                "races": 23,
-                "points": 296,
-                "diff": -37,
+                "races": 26,
+                "points": 305,
+                "diff": -39,
                 "wins": 0,
                 "podiums": 0
             },
             {
                 "name": "MP Motorsport",
                 "position": 4,
-                "races": 25,
-                "points": 200,
-                "diff": -133,
+                "races": 26,
+                "points": 205,
+                "diff": -139,
                 "countryCode": "NL",
                 "wins": 0,
                 "podiums": 0
@@ -289,18 +321,18 @@
             {
                 "name": "DAMS Lucas Oil",
                 "position": 5,
-                "races": 24,
+                "races": 25,
                 "points": 173,
-                "diff": -160,
+                "diff": -171,
                 "wins": 0,
                 "podiums": 0
             },
             {
                 "name": "ART Grand Prix",
                 "position": 6,
-                "races": 24,
+                "races": 25,
                 "points": 161,
-                "diff": -172,
+                "diff": -183,
                 "countryCode": "FR",
                 "wins": 0,
                 "podiums": 0
@@ -310,7 +342,7 @@
                 "position": 7,
                 "races": 24,
                 "points": 128,
-                "diff": -205,
+                "diff": -216,
                 "countryCode": "IT",
                 "wins": 0,
                 "podiums": 0
@@ -318,9 +350,9 @@
             {
                 "name": "HitechGP",
                 "position": 8,
-                "races": 25,
+                "races": 26,
                 "points": 96,
-                "diff": -237,
+                "diff": -248,
                 "countryCode": "GB",
                 "wins": 0,
                 "podiums": 0
@@ -328,9 +360,9 @@
             {
                 "name": "Van Amersfoort Racing",
                 "position": 9,
-                "races": 25,
-                "points": 59,
-                "diff": -274,
+                "races": 26,
+                "points": 60,
+                "diff": -284,
                 "countryCode": "NL",
                 "wins": 0,
                 "podiums": 0
@@ -338,9 +370,9 @@
             {
                 "name": "Prema Powerteam",
                 "position": 10,
-                "races": 23,
+                "races": 24,
                 "points": 51,
-                "diff": -282,
+                "diff": -293,
                 "countryCode": "IT",
                 "wins": 0,
                 "podiums": 0
@@ -348,9 +380,9 @@
             {
                 "name": "AIX Racing",
                 "position": 11,
-                "races": 25,
+                "races": 26,
                 "points": 38,
-                "diff": -295,
+                "diff": -306,
                 "wins": 0,
                 "podiums": 0
             }
@@ -375,9 +407,9 @@
             {
                 "name": "Nikola Tsolov",
                 "position": 2,
-                "races": 21,
-                "points": 200,
-                "diff": -7,
+                "races": 22,
+                "points": 205,
+                "diff": -2,
                 "parentName": "Campos Racing",
                 "wins": 6,
                 "podiums": 9
@@ -385,9 +417,9 @@
             {
                 "name": "Alex Dunne",
                 "position": 3,
-                "races": 23,
-                "points": 189,
-                "diff": -18,
+                "races": 24,
+                "points": 193,
+                "diff": -14,
                 "parentName": "Rodin Motorsport",
                 "wins": 1,
                 "podiums": 9
@@ -395,17 +427,27 @@
             {
                 "name": "Gabriele Minì",
                 "position": 4,
-                "races": 24,
-                "points": 163,
-                "diff": -44,
+                "races": 25,
+                "points": 165,
+                "diff": -42,
                 "parentName": "MP Motorsport",
                 "wins": 2,
                 "podiums": 9
             },
             {
-                "name": "Dino Beganovic",
+                "name": "Noel León",
                 "position": 5,
-                "races": 23,
+                "races": 24,
+                "points": 139,
+                "diff": -68,
+                "parentName": "Campos Racing",
+                "wins": 3,
+                "podiums": 6
+            },
+            {
+                "name": "Dino Beganovic",
+                "position": 6,
+                "races": 24,
                 "points": 137,
                 "diff": -70,
                 "parentName": "DAMS Lucas Oil",
@@ -413,39 +455,29 @@
                 "podiums": 7
             },
             {
-                "name": "Noel León",
-                "position": 6,
-                "races": 23,
-                "points": 133,
-                "diff": -74,
-                "parentName": "Campos Racing",
-                "wins": 3,
-                "podiums": 5
-            },
-            {
                 "name": "Martinius Stenshorne",
                 "position": 7,
-                "races": 22,
-                "points": 107,
-                "diff": -100,
+                "races": 23,
+                "points": 118,
+                "diff": -89,
                 "parentName": "Rodin Motorsport",
-                "wins": 1,
-                "podiums": 4
+                "wins": 2,
+                "podiums": 5
             },
             {
                 "name": "Joshua Duerksen",
                 "position": 8,
-                "races": 21,
-                "points": 90,
-                "diff": -117,
+                "races": 22,
+                "points": 98,
+                "diff": -109,
                 "parentName": "Invicta Racing",
                 "wins": 4,
-                "podiums": 4
+                "podiums": 5
             },
             {
                 "name": "Kush Maini",
                 "position": 9,
-                "races": 22,
+                "races": 23,
                 "points": 90,
                 "diff": -117,
                 "countryCode": "IN",
@@ -466,7 +498,7 @@
             {
                 "name": "Tasanapol Inthraphuvasak",
                 "position": 11,
-                "races": 19,
+                "races": 20,
                 "points": 71,
                 "diff": -136,
                 "parentName": "ART Grand Prix",
@@ -476,7 +508,7 @@
             {
                 "name": "Ritomo Miyata",
                 "position": 12,
-                "races": 23,
+                "races": 24,
                 "points": 70,
                 "diff": -137,
                 "countryCode": "JP",
@@ -487,17 +519,27 @@
             {
                 "name": "Rafael Villagomez",
                 "position": 13,
-                "races": 18,
-                "points": 42,
-                "diff": -165,
+                "races": 19,
+                "points": 43,
+                "diff": -164,
                 "countryCode": "MX",
                 "parentName": "Van Amersfoort Racing",
                 "wins": 0,
                 "podiums": 3
             },
             {
-                "name": "John Bennett",
+                "name": "Oliver Goethe",
                 "position": 14,
+                "races": 20,
+                "points": 40,
+                "diff": -167,
+                "parentName": "MP Motorsport",
+                "wins": 0,
+                "podiums": 2
+            },
+            {
+                "name": "John Bennett",
+                "position": 15,
                 "races": 17,
                 "points": 38,
                 "diff": -169,
@@ -506,19 +548,9 @@
                 "podiums": 2
             },
             {
-                "name": "Oliver Goethe",
-                "position": 15,
-                "races": 19,
-                "points": 37,
-                "diff": -170,
-                "parentName": "MP Motorsport",
-                "wins": 0,
-                "podiums": 2
-            },
-            {
                 "name": "Roman Bilinski",
                 "position": 16,
-                "races": 22,
+                "races": 23,
                 "points": 36,
                 "diff": -171,
                 "parentName": "HitechGP",
@@ -528,7 +560,7 @@
             {
                 "name": "Sebastian Montoya",
                 "position": 17,
-                "races": 20,
+                "races": 21,
                 "points": 30,
                 "diff": -177,
                 "countryCode": "CO",
@@ -539,7 +571,7 @@
             {
                 "name": "Emerson Fittipaldi Jr.",
                 "position": 18,
-                "races": 21,
+                "races": 22,
                 "points": 28,
                 "diff": -179,
                 "countryCode": "BR",
@@ -597,6 +629,38 @@
                 "parentName": "Van Amersfoort Racing",
                 "wins": 0,
                 "podiums": 0
+            },
+            {
+                "name": "Nicola Lacorte",
+                "position": 24,
+                "races": 1,
+                "points": 0,
+                "diff": -207,
+                "countryCode": "IT",
+                "parentName": "Prema Powerteam",
+                "wins": 0,
+                "podiums": 0
+            },
+            {
+                "name": "Ugo Ugochukwu",
+                "position": 25,
+                "races": 1,
+                "points": 0,
+                "diff": -207,
+                "parentName": "Van Amersfoort Racing",
+                "wins": 0,
+                "podiums": 0
+            },
+            {
+                "name": "Nicolas Pino",
+                "position": 26,
+                "races": 1,
+                "points": 0,
+                "diff": -207,
+                "countryCode": "CL",
+                "parentName": "AIX Racing",
+                "wins": 0,
+                "podiums": 0
             }
         ]
     },
@@ -608,37 +672,37 @@
             {
                 "name": "Campos Racing",
                 "position": 1,
-                "races": 25,
-                "points": 333,
+                "races": 26,
+                "points": 344,
                 "diff": 0,
                 "countryCode": "ES",
                 "wins": 0,
                 "podiums": 0
             },
             {
-                "name": "Invicta Racing",
+                "name": "Rodin Motorsport",
                 "position": 2,
-                "races": 25,
-                "points": 297,
-                "diff": -36,
+                "races": 24,
+                "points": 311,
+                "diff": -33,
                 "wins": 0,
                 "podiums": 0
             },
             {
-                "name": "Rodin Motorsport",
+                "name": "Invicta Racing",
                 "position": 3,
-                "races": 23,
-                "points": 296,
-                "diff": -37,
+                "races": 26,
+                "points": 305,
+                "diff": -39,
                 "wins": 0,
                 "podiums": 0
             },
             {
                 "name": "MP Motorsport",
                 "position": 4,
-                "races": 25,
-                "points": 200,
-                "diff": -133,
+                "races": 26,
+                "points": 205,
+                "diff": -139,
                 "countryCode": "NL",
                 "wins": 0,
                 "podiums": 0
@@ -646,18 +710,18 @@
             {
                 "name": "DAMS Lucas Oil",
                 "position": 5,
-                "races": 24,
+                "races": 25,
                 "points": 173,
-                "diff": -160,
+                "diff": -171,
                 "wins": 0,
                 "podiums": 0
             },
             {
                 "name": "ART Grand Prix",
                 "position": 6,
-                "races": 24,
+                "races": 25,
                 "points": 161,
-                "diff": -172,
+                "diff": -183,
                 "countryCode": "FR",
                 "wins": 0,
                 "podiums": 0
@@ -667,7 +731,7 @@
                 "position": 7,
                 "races": 24,
                 "points": 128,
-                "diff": -205,
+                "diff": -216,
                 "countryCode": "IT",
                 "wins": 0,
                 "podiums": 0
@@ -675,9 +739,9 @@
             {
                 "name": "HitechGP",
                 "position": 8,
-                "races": 25,
+                "races": 26,
                 "points": 96,
-                "diff": -237,
+                "diff": -248,
                 "countryCode": "GB",
                 "wins": 0,
                 "podiums": 0
@@ -685,9 +749,9 @@
             {
                 "name": "Van Amersfoort Racing",
                 "position": 9,
-                "races": 25,
-                "points": 59,
-                "diff": -274,
+                "races": 26,
+                "points": 60,
+                "diff": -284,
                 "countryCode": "NL",
                 "wins": 0,
                 "podiums": 0
@@ -695,9 +759,9 @@
             {
                 "name": "Prema Powerteam",
                 "position": 10,
-                "races": 23,
+                "races": 24,
                 "points": 51,
-                "diff": -282,
+                "diff": -293,
                 "countryCode": "IT",
                 "wins": 0,
                 "podiums": 0
@@ -705,9 +769,9 @@
             {
                 "name": "AIX Racing",
                 "position": 11,
-                "races": 25,
+                "races": 26,
                 "points": 38,
-                "diff": -295,
+                "diff": -306,
                 "wins": 0,
                 "podiums": 0
             }
