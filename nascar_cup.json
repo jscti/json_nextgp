@@ -3693,8 +3693,8 @@
         "index": "38 / 38",
         "season": 2027,
         "title": "NASCAR Cup Series at Homestead-Miami",
-        "start": "2027-11-14T00:00:00+00:00",
-        "end": "2027-11-14T04:00:00+00:00",
+        "start": "2027-11-14T06:00:00+00:00",
+        "end": "2027-11-14T10:00:00+00:00",
         "timezone": "America/New_York",
         "latitude": 25.4718946,
         "longitude": -80.4759905,
@@ -3702,6 +3702,23 @@
         "countryCode": "US",
         "cityName": "Homestead",
         "stateName": "Florida",
-        "steps": []
+        "steps": [
+            {
+                "id": "5475a856d",
+                "title": "Race 1",
+                "type": "race",
+                "start": "2027-11-14T06:00:00+00:00",
+                "channels": [],
+                "hasSummary": false,
+                "hasTime": true,
+                "startLocal": "2027-11-14T01:00:00-05:00",
+                "endLocal": null,
+                "index": null,
+                "weatherCondition": null,
+                "weatherIcon": null,
+                "weatherRainProbability": null,
+                "isNightEvent": false
+            }
+        ]
     }
 ]
