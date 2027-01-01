@@ -4,4 +4,48 @@ PRODID:-//NextGP//Race Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:NextGP | NascarCup | Practice
+BEGIN:VEVENT
+UID:nascar_cup-2ae390fac-2b367b7f9@nextgp.app
+DTSTAMP:20270101T024029Z
+DTSTART:20270212T231500Z
+SUMMARY:NascarCup | Practice | NASCAR Cup Series at Daytona 
+LOCATION:Daytona International Speedway\, Daytona Beach\, US
+GEO:29.2108147;-81.0228331
+CATEGORIES:NascarCup,Motorsport,practice
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar_cup-1aa28c12f-20c5d9495@nextgp.app
+DTSTAMP:20270101T024029Z
+DTSTART:20270217T150000Z
+SUMMARY:NascarCup | Practice 1 | NASCAR Cup Series at Daytona 
+LOCATION:Daytona International Speedway\, Daytona Beach\, US
+GEO:29.2108147;-81.0228331
+CATEGORIES:NascarCup,Motorsport,practice
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar_cup-1aa28c12f-535dde852@nextgp.app
+DTSTAMP:20270101T024029Z
+DTSTART:20270219T223000Z
+SUMMARY:NascarCup | Practice 2 | NASCAR Cup Series at Daytona 
+LOCATION:Daytona International Speedway\, Daytona Beach\, US
+GEO:29.2108147;-81.0228331
+CATEGORIES:NascarCup,Motorsport,practice
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar_cup-1aa28c12f-4e494f5b8@nextgp.app
+DTSTAMP:20270101T024029Z
+DTSTART:20270220T200000Z
+SUMMARY:NascarCup | Practice 3 | NASCAR Cup Series at Daytona 
+LOCATION:Daytona International Speedway\, Daytona Beach\, US
+GEO:29.2108147;-81.0228331
+CATEGORIES:NascarCup,Motorsport,practice
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR
